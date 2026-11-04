@@ -1,10 +1,10 @@
-# Veinova – Mobile Blood Bank App
+# ATHAR | أثر – Mobile Blood Bank App
 
 ## 1. Project Name
-**Veinova – Mobile Blood Bank Application**
+**ATHAR | أثر – Mobile Blood Bank Application**
 
 ## 2. Project Idea
-Veinova is a mobile blood bank application designed to connect blood donors, patients in urgent need, and charitable organizations through a single platform. It aims to simplify donor registration, emergency blood requests, donation campaign tracking, and financial contributions to charitable cases. The app will also support NGOs in coordinating blood donation campaigns and managing blood inventory.
+ATHAR is a mobile blood bank application designed to connect blood donors, patients in urgent need, and charitable organizations through a single platform. It aims to simplify donor registration, emergency blood requests, donation campaign tracking, and financial contributions to charitable cases. The app will also support NGOs in coordinating blood donation campaigns and managing blood inventory.
 
 ## 3. Team Members
 
