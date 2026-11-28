@@ -63,6 +63,6 @@ The following KPIs will be used to monitor project progress and evaluate the qua
 
 **Instructor Name:** Eng / Mohamed Kamar
 
-## 7. Projects Files
+## 7. Project Files
 
 **Figma Link** : https://www.figma.com/design/2Xp4uy3jbu6L4wkrk9RXcO/ather?node-id=0-1&t=D40IxsSBYQc4FZZb-1
